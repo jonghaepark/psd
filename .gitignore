@@ -1,0 +1,67 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Packaging/build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+pip-wheel-metadata/
+
+# Local environments
+.env
+.venv/
+venv/
+env/
+*.env
+
+# IDE/editor noise
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Experiment outputs
+results/*
+!results/.gitkeep
+runs/
+checkpoints/
+exps/
+plots/
+visualization/
+video/
+videos/
+logs/
+wandb/
+
+# Generated media and large checkpoints
+*.mp4
+*.avi
+*.gif
+*.mov
+*.mkv
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.pickle
+
+# MuJoCo/runtime logs
+MUJOCO_LOG.TXT
+mujoco*.log
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,26 @@
+name: psd
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.9
+  - pip
+  - setuptools<60
+  - wheel
+  - cython<3
+  - patchelf
+  - numpy=1.26
+  - scipy
+  - matplotlib
+  - scikit-learn=1.4
+  - pillow=9.5
+  - tensorboard=2.16
+  - pytorch=2.3
+  - pytorch-cuda=12.1
+  - pip:
+      - gym==0.22.0
+      - mujoco-py==2.1.2.14
+      - imageio==2.34.0
+      - imageio-ffmpeg
